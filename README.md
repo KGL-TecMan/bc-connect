@@ -1,3 +1,10 @@
+Example Prompts
+1. Summarise my unread emails from the last 48 hours. Group them into: needs a reply today, can wait, and FYI only. For the top three, draft a short, friendly reply I can review before sending.
+
+
+
+
+
 
 BiFrost Chat Prompts  
 tell me the last transaction
